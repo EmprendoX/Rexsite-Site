@@ -22,7 +22,15 @@
      90 días. Chat con AI: precio normal $99/mes, hoy en promoción a $70/mes
      (mensual, sin pago anual). "Add Rexsite AI" va al link de Stripe de
      $70/mes; "See it live" va al demo con el chat prendido. El link de
-     Growth ($599) NO va aquí: se manda después de la llamada. -->
+     Growth ($599) NO va aquí: se manda después de la llamada.
+     6 dic 2026: planes nuevos de Agustín. Tres tarjetas: RexSite Website
+     (gratis para siempre, con Leads y RexSite Academy), RexSite AI $49/mes
+     (chat; link de Stripe de $49) y RexSite AI + Voice $69/mes (todavía NO
+     existe: "Coming Soon" con lista de espera, formulario de Netlify
+     "lista-voz", no cobra nada). Abajo, tabla para comparar y Rexsite
+     Growth aparte (mismo texto y botón ?b=tarjeta). Solo Estados Unidos.
+     En la sección 3 (chat): precio $49 y 2 frases corregidas (no hay
+     correos de seguimiento automáticos ni WhatsApp en Estados Unidos). -->
 <title>RexSite — Turn Your Ad Budget Into More Real Estate Deals.</title>
 <meta name="description" content="Get your real estate website free. Add AI to handle your leads 24/7. Activate a complete marketing system when you're ready to grow.">
 <meta name="theme-color" content="#0A1D36">
@@ -229,6 +237,80 @@
 .plan__sello + .plan__precio{ margin-top:12px; }
 .plan__nota--oferta{ font-weight:700; font-size:.98rem; color:var(--navy); }
 .cta-block .fuerte s{ color:#93ABC6; font-weight:600; }
+
+/* 6 dic 2026: planes nuevos (Free / RexSite AI / AI + Voice), tabla para
+   comparar, lista de espera de Voice y Rexsite Growth como franja aparte. */
+.planes__lema{ margin-top:20px; }
+.plan__lista{ list-style:none; margin:22px 0 0; padding:0; display:grid; gap:10px; }
+.plan__lista li{ display:flex; align-items:flex-start; gap:10px; font-size:.95rem; line-height:1.45; color:var(--tx-2); }
+.plan__lista .tick{
+  flex:none; width:20px; height:20px; border-radius:50%; margin-top:1px;
+  display:grid; place-items:center; background:var(--green-soft); color:var(--green);
+}
+.plan__lista .plan__todo{ font-weight:700; color:var(--navy); }
+.plan__lista a{ color:var(--blue-deep); font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.plan__frase{
+  margin-top:22px; font-family:var(--f-display); font-weight:800;
+  font-size:1rem; line-height:1.4; color:var(--navy);
+}
+.plan__pie{ margin-top:12px; text-align:center; font-size:.88rem; color:var(--tx-3); }
+/* RexSite AI: la tarjeta que se marca. */
+.plan--dest{ border:2px solid var(--blue-2); box-shadow:var(--sh-lg); }
+.plan--dest::before{
+  content:""; position:absolute; inset:0 0 auto 0; height:4px;
+  background:linear-gradient(90deg,var(--blue-deep),var(--blue-2),var(--green));
+}
+/* AI + Voice: todavía no existe. */
+.plan--pronto{ background:var(--ivory-2); border:1.5px dashed #C3CEDB; box-shadow:var(--sh-sm); }
+.plan__sello--pronto{ color:#fff; background:var(--navy); }
+/* El sello va en la esquina para que el precio quede a la altura de las otras tarjetas. */
+.plan--pronto .plan__sello{ position:absolute; top:clamp(20px,2.2vw,28px); right:clamp(20px,2.2vw,28px); margin-top:0; }
+.plan--pronto .plan__sello + .plan__precio{ margin-top:16px; }
+/* Lista de espera de Voice */
+.espera{ display:grid; gap:10px; }
+.espera__label{ font-size:.9rem; font-weight:600; color:var(--tx-2); }
+.espera input[type="email"]{
+  width:100%; padding:15px 18px; border:1.5px solid #C3CEDB; border-radius:var(--r-pill);
+  font:inherit; font-size:1rem; color:var(--tx); background:var(--paper);
+}
+.espera input[type="email"]:focus{ outline:2px solid var(--blue-2); outline-offset:2px; border-color:var(--blue-2); }
+.espera .btn{ width:100%; }
+.espera .btn[disabled]{ opacity:.6; cursor:default; transform:none; }
+.espera__msg{ font-size:.92rem; font-weight:600; color:var(--green); text-align:center; }
+.espera__msg:focus{ outline:none; }
+.espera__msg.es-error{ color:#B42318; }
+.espera.is-listo .espera__label, .espera.is-listo input, .espera.is-listo .btn{ display:none; }
+.espera.is-listo + .plan__pie{ display:none; }
+.espera.is-listo .espera__msg{ font-size:1rem; padding:14px 0; }
+/* Tabla para comparar */
+.comparar{ max-width:880px; margin:clamp(48px,5.5vw,72px) auto 0; }
+.comparar__titulo{ text-align:center; font-size:clamp(1.25rem,1.9vw,1.6rem); }
+.comparar__caja{
+  position:relative; margin-top:22px; overflow-x:auto; border-radius:var(--r-lg);
+  background:var(--paper); border:1px solid var(--line); box-shadow:var(--sh-md);
+}
+.comparar table{ width:100%; border-collapse:collapse; }
+.comparar th, .comparar td{ padding:12px 8px; border-bottom:1px solid var(--line); text-align:center; font-size:.9rem; line-height:1.35; }
+.comparar thead th{ font-family:var(--f-display); font-weight:800; color:var(--navy); vertical-align:bottom; }
+.comparar thead th small{ display:block; margin-top:3px; font-family:var(--f-text); font-weight:600; font-size:.76rem; color:var(--tx-3); }
+.comparar tbody th{ text-align:left; font-weight:600; color:var(--tx-2); }
+.comparar tbody tr:last-child th, .comparar tbody tr:last-child td{ border-bottom:0; }
+.comparar .col-ai{ background:rgba(63,160,255,.07); }
+.comparar .si{ display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%; background:var(--green-soft); color:var(--green); }
+.comparar .no{ color:#A3B0BF; font-weight:700; }
+.comparar .pronto{ font-family:var(--f-display); font-size:.7rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--navy); }
+.comparar .sr{ position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+@media (min-width:700px){
+  .comparar th, .comparar td{ padding:14px 18px; font-size:.97rem; }
+  .comparar tbody th{ padding-left:26px; }
+}
+/* Rexsite Growth: franja aparte debajo de los planes (usa el estilo oscuro de .plan--growth). */
+.plan--banda{ display:grid; gap:6px; margin-top:clamp(48px,5.5vw,72px); }
+.plan--banda .plan__cta{ padding-top:20px; }
+@media (min-width:900px){
+  .plan--banda{ grid-template-columns:1fr auto; align-items:center; column-gap:48px; padding:clamp(34px,3.4vw,48px); }
+  .plan--banda .plan__cta{ margin-top:0; padding-top:0; }
+}
 </style>
 
 <!-- Meta Pixel Code: pixel "Rexsite.ai USA", el mismo de /start
@@ -382,56 +464,138 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- ══════════════════ LAS TRES TARJETAS ══════════════════
-     Gratis → registro (data-cta). IA → por ahora el demo con el chat
-     prendido (falta el link de pago). Growth → cuestionario (?b=tarjeta). -->
+<!-- ══════════════════ LOS PLANES ══════════════════
+     6 dic 2026. Gratis → registro (data-cta). RexSite AI → link de Stripe
+     de $49/mes (sin data-cta). AI + Voice → lista de espera (no cobra).
+     Growth → cuestionario (?b=tarjeta, igual que antes). -->
 <section class="section s-ivory" id="planes">
   <div class="wrap wrap--wide">
     <div class="shead shead--center">
-      <h2 class="rv">Start Free. <span class="grad">Grow When You're Ready.</span></h2>
+      <h2 class="rv">Start Free. <span class="grad">Grow at Your Own Pace.</span></h2>
+      <p class="lead planes__lema rv rv-d1">Look professional. Never miss an opportunity. Generate more business. Close more deals.</p>
     </div>
 
     <div class="planes">
 
       <article class="plan rv">
-        <p class="plan__lema">Make a great first impression.</p>
-        <h3>Start Free</h3>
-        <p class="plan__precio">$0</p>
+        <p class="plan__lema">RexSite Website</p>
+        <p class="plan__precio">Free<small> forever</small></p>
+        <h3>Look Professional. Get Connected.</h3>
         <div class="txt">
-          <p>Launch your professional real estate website with your branding, listings, built-in CRM, and contact tools.</p>
-          <p>Buyers can reach you by text message or email, and every inquiry is saved for you.</p>
-          <p class="fuerte">No credit card required.</p>
+          <p>Your own professional real estate website, with everything potential buyers need to discover your properties and contact you directly.</p>
         </div>
+        <ul class="plan__lista">
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Professional real estate website</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Property listings and management</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Individual property pages</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Direct email notifications</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>“Text us” button — buyers text you directly</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Buyer contact forms</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Lead inbox — every inquiry saved</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Mobile-friendly design</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span><a href="https://reset-edu.netlify.app" target="_blank" rel="noopener" aria-label="RexSite Academy (opens in a new tab)">RexSite Academy</a>: free courses + AI marketing mentor</span></li>
+        </ul>
+        <p class="plan__frase">Your properties. Your leads. Your business.</p>
         <div class="plan__cta">
           <a class="btn" data-cta href="/start/signup.html">
             Get My Free Website
             <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
+          <p class="plan__pie">Ready in 5 minutes. No credit card required.</p>
           <a class="plan__demo" href="/guide/">See how it works, step by step</a>
         </div>
       </article>
 
-      <article class="plan rv rv-d1">
-        <p class="plan__lema">Never leave a lead waiting.</p>
-        <h3>Add Your AI Assistant</h3>
-        <p class="plan__sello">Limited-Time Offer</p>
-        <p class="plan__precio"><s>$99</s>$70<small>/month</small></p>
-        <p class="plan__nota plan__nota--oferta">Get the yearly rate — without the yearly commitment.</p>
+      <article class="plan plan--dest rv rv-d1">
+        <p class="plan__lema">RexSite AI</p>
+        <p class="plan__precio">$49<small>/month</small></p>
+        <h3>Stay Connected. Never Miss an Opportunity.</h3>
         <div class="txt">
-          <p>Let AI answer questions about your properties, help visitors find what they're looking for, capture inquiries, and keep follow-up moving.</p>
-          <p class="fuerte">Your website saves every inquiry. Your AI assistant answers it — instantly.</p>
+          <p>Give potential buyers immediate assistance, day and night, and capture every opportunity — even when you're busy.</p>
         </div>
+        <ul class="plan__lista">
+          <li class="plan__todo"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Everything in RexSite Website</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>24/7 website AI assistant</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Intelligent property conversations</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Automated lead capture</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Instant lead notifications</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Conversation history and summaries</span></li>
+        </ul>
+        <p class="plan__frase">Your AI assistant. Always on. Your competitive advantage.</p>
         <div class="plan__cta">
-          <a class="btn btn--ghost" href="https://buy.stripe.com/9B6cMY8rA4Opgdh0CT6sw07" aria-label="Add Rexsite AI for US$70 a month (goes to secure checkout)">
-            Add Rexsite AI
+          <a class="btn" href="https://buy.stripe.com/14AbIU0Z8bcN7GL3P56sw0a" aria-label="Get RexSite AI for US$49 a month (goes to secure checkout)">
+            Get RexSite AI
             <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
           <a class="plan__demo" href="https://demo-usa.rexsite.ai" target="_blank" rel="noopener" aria-label="See it live (opens a demo website in a new tab)">See it live</a>
         </div>
       </article>
 
-      <article class="plan plan--growth rv rv-d2">
-        <p class="plan__lema">Close more deals.</p>
+      <article class="plan plan--pronto rv rv-d2">
+        <p class="plan__lema">RexSite AI + Voice</p>
+        <p class="plan__sello plan__sello--pronto">Coming Soon</p>
+        <p class="plan__precio">$69<small>/month</small></p>
+        <h3>Your Next Deal Could Start While You're Closing Another.</h3>
+        <div class="txt">
+          <p>Give your real estate business an AI receptionist that answers when you can't.</p>
+        </div>
+        <ul class="plan__lista">
+          <li class="plan__todo"><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Everything in RexSite AI</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>AI phone receptionist</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Missed-call answering</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Caller information capture</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Call summaries</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Instant call notifications</span></li>
+          <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>Included voice minutes</span></li>
+        </ul>
+        <p class="plan__frase">You focus on selling real estate. Your AI keeps you connected.</p>
+        <div class="plan__cta">
+          <form class="espera" id="form-voz" name="lista-voz" method="POST" action="/start/plan.html"
+                data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="lista-voz">
+            <p hidden><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <label class="espera__label" for="voz-email">Get notified when it launches.</label>
+            <input id="voz-email" type="email" name="email" required maxlength="200" autocomplete="email" placeholder="you@example.com">
+            <button class="btn btn--ghost" type="submit">Join the Waitlist</button>
+            <p class="espera__msg" role="status" aria-live="polite" tabindex="-1"></p>
+          </form>
+          <p class="plan__pie">No payment now. We'll email you when it's ready.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="comparar rv">
+      <h3 class="comparar__titulo">Compare Plans</h3>
+      <div class="comparar__caja">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr">Feature</span></th>
+              <th scope="col">Free <small>Forever</small></th>
+              <th scope="col" class="col-ai">RexSite AI <small>$49/month</small></th>
+              <th scope="col">AI + Voice <small>$69/month · Soon</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Professional website</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">Property management</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">Direct email notifications</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">“Text us” button (SMS)</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">Lead inbox</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">RexSite Academy</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">AI marketing mentor</th><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">24/7 intelligent chat</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">Chat lead capture &amp; summaries</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td class="col-ai"><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td><td><span class="si" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="sr">Included</span></td></tr>
+            <tr><th scope="row">AI phone receptionist</th><td><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td class="col-ai"><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td><td><span class="pronto">Soon</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <article class="plan plan--growth plan--banda rv">
+      <div>
+        <p class="plan__lema">Prefer we do it for you?</p>
         <h3>Activate Rexsite Growth</h3>
         <p class="plan__precio"><s>$799</s>$599<small>/month</small></p>
         <p class="plan__nota">Now: $599/month for a limited initial group of qualifying clients.</p>
@@ -441,15 +605,15 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
           <p class="fuerte">Your website and AI assistant are included.</p>
           <p>Advertising budget is separate.</p>
         </div>
-        <div class="plan__cta">
-          <a class="btn" data-growth href="/start/call.html?b=tarjeta">
-            See If My Market Qualifies
-            <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-        </div>
-      </article>
+      </div>
+      <div class="plan__cta">
+        <a class="btn" data-growth href="/start/call.html?b=tarjeta">
+          See If My Market Qualifies
+          <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </article>
 
-    </div>
   </div>
 </section>
 
@@ -623,14 +787,14 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
           <p>A buyer opens a listing and has a question.</p>
           <p>Your AI chat responds using your property information, helps them explore their options, and gives them a way to request more details.</p>
           <p>When they leave their contact information, your system captures the inquiry and notifies you.</p>
-          <p>Your automated email confirms receipt, responds, and follows up according to the sequence you configure.</p>
-          <p>Buyers can also reach you through text message, WhatsApp or email.</p>
+          <p>You get an email with a summary of the conversation, so you can follow up right away.</p>
+          <p>Buyers can also reach you through text message or email.</p>
           <p class="fuerte" style="margin-top:18px">You receive the opportunity with the context you need to continue the conversation.</p>
         </div>
         <div class="cta-block rv rv-d2" style="margin-top:28px">
-          <p class="fuerte">Add your AI assistant for <s>$99</s> $70/month — limited-time offer.</p>
-          <a class="btn btn--ghost" href="https://buy.stripe.com/9B6cMY8rA4Opgdh0CT6sw07" aria-label="Add Rexsite AI for US$70 a month (goes to secure checkout)">
-            Add Rexsite AI
+          <p class="fuerte">Add your AI assistant for $49/month.</p>
+          <a class="btn btn--ghost" href="https://buy.stripe.com/14AbIU0Z8bcN7GL3P56sw0a" aria-label="Add RexSite AI for US$49 a month (goes to secure checkout)">
+            Add RexSite AI
             <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
           <a class="plan__demo" href="https://demo-usa.rexsite.ai" target="_blank" rel="noopener" aria-label="See it live (opens a demo website in a new tab)">See it live</a>
@@ -912,6 +1076,56 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
   </div>
   <a class="btn" data-growth href="/start/call.html?b=barra">Get Started</a>
 </div>
+
+<!-- Lista de espera de RexSite AI + Voice (6 dic 2026): guarda el correo
+     en los formularios de Netlify ("lista-voz"). No cobra nada y no manda
+     eventos al píxel. En la Mac (localhost) no hay Netlify: solo lo simula. -->
+<script>
+(function () {
+  'use strict';
+  var form = document.getElementById('form-voz');
+  if (!form) return;
+  // Navegador muy viejo: se deja el envío normal del formulario (Netlify lo acepta).
+  if (!window.fetch || !window.FormData || !FormData.prototype.forEach) return;
+  var LOCAL = /^(localhost|127\.0\.0\.1)$/.test(window.location.hostname);
+  var msg = form.querySelector('.espera__msg');
+  var boton = form.querySelector('button[type="submit"]');
+  var enviando = false;
+
+  function listo() {
+    form.classList.add('is-listo');
+    msg.className = 'espera__msg';
+    msg.textContent = "You're on the list! We'll email you when it's ready.";
+    try { msg.focus({ preventScroll: true }); } catch (e) { /* sin foco, no pasa nada */ }
+  }
+  function fallo() {
+    enviando = false;
+    boton.disabled = false;
+    msg.className = 'espera__msg es-error';
+    msg.textContent = 'Something went wrong. Please try again.';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (enviando) return;
+    var partes = [];
+    new FormData(form).forEach(function (v, k) {
+      partes.push(encodeURIComponent(k) + '=' + encodeURIComponent(String(v)));
+    });
+    var cuerpo = partes.join('&');
+    enviando = true;
+    boton.disabled = true;
+    msg.className = 'espera__msg';
+    msg.textContent = 'Sending…';
+    if (LOCAL) { window.__envioDePrueba = cuerpo; setTimeout(listo, 400); return; }
+    fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: cuerpo
+    }).then(function (r) { if (r.ok) listo(); else fallo(); }).catch(fallo);
+  });
+})();
+</script>
 
 <!-- Los mismos scripts de /start, sin cambios. -->
 <script src="/start/assets/js/rastreo.js?v=1" defer></script>
