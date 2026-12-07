@@ -74,7 +74,9 @@ fbq('track', 'PageView');
     });
   }
 })();
-// Desde el 23 nov 2026 ya no hay botón de pago ni evento al hacer clic.
+// Desde el 23 nov 2026 ya no hay botón de pago de la prueba. 7 dic 2026:
+// recuadro para agregar RexSite AI ($49/mes, link de Stripe), sin evento
+// al píxel al hacer clic.
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1737083810729024&ev=Lead&noscript=1"
@@ -107,6 +109,19 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=Lead&noscript=1"
 .puente__condiciones{ font-size:.92rem; color:var(--tx-2); margin-top:16px; }
 .puente .puente__condiciones{ margin-bottom:0; }
 .puente .puente__diseno{ font-size:.88rem; color:var(--tx-3); margin-top:28px; margin-bottom:0; }
+
+/* 7 dic 2026: ofrecer RexSite AI al terminar el registro. */
+.puente__ai{
+  margin-top:28px; padding:24px 22px; border-radius:var(--r-lg);
+  background:var(--paper); border:1px solid var(--line); box-shadow:var(--sh-md);
+}
+.puente .puente__ai .puente__ai-titulo{
+  font-family:var(--f-display); font-weight:800; font-size:1.15rem;
+  color:var(--navy); margin-bottom:8px;
+}
+.puente .puente__ai p{ margin-bottom:16px; }
+.puente .puente__ai .btn{ width:100%; max-width:320px; }
+.puente .puente__ai .puente__ai-nota{ font-size:.88rem; color:var(--tx-3); margin:12px 0 0; }
 </style>
 </head>
 <body>
@@ -134,6 +149,15 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=Lead&noscript=1"
 
     <!-- ?diseno=signature|clasica: el diseño que eligió en el formulario. -->
     <p class="puente__diseno" id="msg-diseno" hidden>Design selected: <strong id="diseno"></strong></p>
+
+    <!-- 7 dic 2026: RexSite AI se agrega después del sitio. El chat lo
+         prende Agustín a mano cuando llega el aviso del pago. -->
+    <div class="puente__ai">
+      <p class="puente__ai-titulo">Want your AI assistant now?</p>
+      <p>Answer every buyer 24/7, capture their details, and get a summary by email. $49/month.</p>
+      <a class="btn" href="https://buy.stripe.com/14AbIU0Z8bcN7GL3P56sw0a" aria-label="Add RexSite AI for US$49 a month (goes to secure checkout)">Add RexSite AI</a>
+      <p class="puente__ai-nota">We'll turn it on for your website and email you when it's ready.</p>
+    </div>
   </div>
 </main>
 
