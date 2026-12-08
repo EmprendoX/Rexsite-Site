@@ -1,0 +1,94 @@
+/* Navidad 2026 (8 dic): adornos sobre el diseño de siempre de /start/plan.
+   Solo lo usa plan.html. Para quitar la Navidad: borrar este archivo, su
+   <link> en plan.html y los bloques marcados "Navidad" (y volver a poner la
+   portada de antes desde git). */
+
+:root{ --xmas-band:38px; }
+@media (max-width:640px){ :root{ --xmas-band:34px; } }
+
+/* Franja de arriba (va dentro del header fijo: se ve siempre) */
+.xmas-band{
+  display:flex; align-items:center; justify-content:center; gap:10px;
+  height:var(--xmas-band); padding:0 16px;
+  background:#06101F; color:#fff; text-decoration:none;
+  font-family:var(--f-display); font-weight:700; font-size:.88rem; letter-spacing:.005em;
+  border-bottom:1px solid rgba(233,169,58,.35);
+  white-space:nowrap; overflow:hidden;
+}
+.xmas-band img{ width:28px; height:auto; flex:none; }
+.xmas-band b{
+  color:#F6CE86; font-weight:800; font-size:.74rem; letter-spacing:.13em; text-transform:uppercase;
+}
+.xmas-band__sep{ color:#F6CE86; }
+.xmas-band__oferta strong{ color:#F6CE86; font-weight:800; }
+.xmas-band__nota{ color:#B9CBE0; font-weight:600; }
+.xmas-band .arw{ flex:none; color:#F6CE86; transition:transform .2s; }
+.xmas-band:hover .arw{ transform:translateX(3px); }
+.xmas-band__corta{ display:none; }
+@media (max-width:760px){ .xmas-band__nota{ display:none; } }
+@media (max-width:560px){
+  .xmas-band{ font-size:.76rem; gap:7px; padding:0 8px; }
+  .xmas-band img{ width:22px; }
+  .xmas-band b{ font-size:.7rem; letter-spacing:.07em; }
+  .xmas-band .arw{ display:none; }
+  .xmas-band__larga{ display:none; }
+  .xmas-band__corta{ display:inline; }
+}
+@media (max-width:380px){ .xmas-band img{ display:none; } }
+
+/* Portada: lugar para la franja y la guirnalda */
+.hero{ padding-top:calc(74px + var(--xmas-band) + clamp(62px,7.5vw,100px)); }
+.xmas-nieve{
+  position:absolute; inset:0; pointer-events:none;
+  background:url(../img/nieve.svg) repeat 0 0 / 640px 420px;
+}
+.xmas-guirnalda{
+  position:absolute; left:0; right:0; top:calc(74px + var(--xmas-band) - 4px); height:56px;
+  background:url(../img/guirnalda.svg) repeat-x 0 0 / 300px 56px;
+  pointer-events:none; z-index:1;
+}
+@media (max-width:560px){ .xmas-guirnalda{ height:42px; background-size:225px 42px; } }
+
+/* Título: "Real Estate in 2027?" siempre junto, en su propio renglón */
+.hero h1 .grad{ display:block; }
+
+/* Etiqueta dorada con estrella */
+.hero .badge .xmas-estrella{ flex:none; color:var(--gold); }
+
+/* La escalera de 3 pasos */
+.xmas-pasos{ list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.xmas-paso{
+  position:relative; display:grid; grid-template-columns:34px minmax(0,1fr) auto;
+  gap:14px; align-items:center; padding:13px 16px;
+  border-radius:var(--r-md); border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.03);
+}
+.xmas-paso__n{
+  width:32px; height:32px; border-radius:50%; display:grid; place-items:center;
+  background:#163A66; color:#fff; font-family:var(--f-display); font-weight:800; font-size:.95rem;
+}
+.xmas-paso__txt b{ display:block; font-family:var(--f-display); font-weight:800; font-size:1.02rem; color:#fff; }
+.xmas-paso__txt small{ display:block; margin-top:2px; font-size:.9rem; line-height:1.4; color:#A8C0DA; }
+.xmas-paso__precio{
+  font-family:var(--f-display); font-weight:800; font-size:.95rem; color:#fff;
+  white-space:nowrap; text-align:right;
+}
+.xmas-paso--gratis{ border-color:rgba(233,169,58,.7); background:rgba(233,169,58,.09); }
+.xmas-paso--gratis .xmas-paso__n{ background:var(--gold); color:var(--ink); }
+.xmas-paso--gratis .xmas-paso__precio{ color:#F6CE86; letter-spacing:.04em; }
+.xmas-paso__acebo{ position:absolute; right:-12px; top:-18px; width:46px; height:auto; pointer-events:none; }
+.hero .offer .offer__btns{ margin-top:20px; }
+.xmas-nota{ margin-top:12px; font-size:.88rem; color:#A8C0DA; }
+@media (max-width:420px){
+  .xmas-paso{ grid-template-columns:30px minmax(0,1fr); gap:12px; padding:12px 14px; }
+  .xmas-paso__n{ width:30px; height:30px; }
+  .xmas-paso__precio{ grid-column:2; text-align:left; margin-top:-6px; }
+  .xmas-paso__acebo{ right:-6px; }
+}
+
+/* Tarjeta del plan gratis */
+.plan--xmas{ border-color:rgba(233,169,58,.6); }
+.plan__acebo{ position:absolute; top:16px; right:16px; width:54px; height:auto; pointer-events:none; }
+
+/* Cierre: la guirnalda arriba */
+.close{ position:relative; }
+.xmas-guirnalda--cierre{ top:0; }
