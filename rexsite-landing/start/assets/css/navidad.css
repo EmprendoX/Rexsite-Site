@@ -72,16 +72,27 @@
   font-family:var(--f-display); font-weight:800; font-size:.95rem; color:#fff;
   white-space:nowrap; text-align:right;
 }
-.xmas-paso--gratis{ border-color:rgba(233,169,58,.7); background:rgba(233,169,58,.09); }
-.xmas-paso--gratis .xmas-paso__n{ background:var(--gold); color:var(--ink); }
-.xmas-paso--gratis .xmas-paso__precio{ color:#F6CE86; letter-spacing:.04em; }
+/* Los cuadros se pueden picar (8 dic) */
+a.xmas-paso{ text-decoration:none; color:inherit; transition:transform .2s, border-color .2s, background .2s, box-shadow .2s; }
+a.xmas-paso:hover{ transform:translateY(-2px); border-color:rgba(63,160,255,.7); background:rgba(255,255,255,.07); }
+a.xmas-paso:focus-visible{ outline:2px solid var(--blue-2); outline-offset:3px; }
+.xmas-paso__precio{ display:inline-flex; align-items:center; gap:6px; }
+.xmas-paso__flecha{ flex:none; opacity:.55; transition:transform .2s, opacity .2s; }
+a.xmas-paso:hover .xmas-paso__flecha{ opacity:1; transform:translateX(2px); }
+/* Cuadro 1: "tarjeta de regalo" (opción A): claro, borde dorado, rojo navideño */
+.xmas-paso--gratis{ background:#FBF8F3; border:1.5px solid #E9A93A; }
+.xmas-paso--gratis .xmas-paso__txt b{ color:var(--navy); }
+.xmas-paso--gratis .xmas-paso__txt small{ color:var(--tx-2); }
+.xmas-paso--gratis .xmas-paso__n{ background:#C62F3A; color:#fff; }
+.xmas-paso--gratis .xmas-paso__precio{ color:#C62F3A; letter-spacing:.04em; }
+a.xmas-paso--gratis:hover{ background:#fff; border-color:#E9A93A; box-shadow:0 12px 28px rgba(3,10,22,.35); }
 .xmas-paso__acebo{ position:absolute; right:-12px; top:-18px; width:46px; height:auto; pointer-events:none; }
 .hero .offer .offer__btns{ margin-top:20px; }
 .xmas-nota{ margin-top:12px; font-size:.88rem; color:#A8C0DA; }
 @media (max-width:420px){
   .xmas-paso{ grid-template-columns:30px minmax(0,1fr); gap:12px; padding:12px 14px; }
   .xmas-paso__n{ width:30px; height:30px; }
-  .xmas-paso__precio{ grid-column:2; text-align:left; margin-top:-6px; }
+  .xmas-paso__precio{ grid-column:2; justify-self:start; margin-top:-6px; }
   .xmas-paso__acebo{ right:-6px; }
 }
 
