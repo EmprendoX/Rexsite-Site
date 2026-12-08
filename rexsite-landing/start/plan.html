@@ -40,9 +40,14 @@
      y barra del celular) va al registro. La garantía de la portada dice
      "With Rexsite Growth". Se quitaron frases de cosas que no existen
      (secuencias de seguimiento, confirmación al comprador, registrar
-     llamadas, recordatorios). Títulos y orden de la página iguales. -->
-<title>RexSite — Turn Your Ad Budget Into More Real Estate Deals.</title>
-<meta name="description" content="Get your real estate website free. Add AI to handle your leads 24/7. Activate a complete marketing system when you're ready to grow.">
+     llamadas, recordatorios). Títulos y orden de la página iguales.
+     8 dic 2026: Navidad (Agustín). Mismo diseño y oferta, con adornos
+     (guirnalda, acebo, nieve) en assets/css/navidad.css; franja
+     "Holiday Special" arriba; portada con el título "Ready to Sell More
+     Real Estate in 2027?" y la escalera de 3 pasos; CRM -> lead
+     management. Lo de Navidad va marcado "Navidad". -->
+<title>RexSite — Ready to Sell More Real Estate in 2027?</title>
+<meta name="description" content="One complete system to get more clients. Start free and grow at your own pace.">
 <meta name="theme-color" content="#0A1D36">
 <link rel="icon" href="/start/assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/start/assets/img/favicon.png">
@@ -50,8 +55,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="RexSite">
-<meta property="og:title" content="Turn Your Ad Budget Into More Real Estate Deals.">
-<meta property="og:description" content="Get your real estate website free. Add AI to handle your leads 24/7. Activate a complete marketing system when you're ready to grow.">
+<meta property="og:title" content="Ready to Sell More Real Estate in 2027?">
+<meta property="og:description" content="One complete system to get more clients. Start free and grow at your own pace.">
 <meta property="og:image" content="https://www.rexsite.ai/start/assets/img/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -306,6 +311,8 @@
 /* Celular angosto: que la tabla quepa con la columna "Growth $599/month". */
 @media (max-width:400px){ .comparar th, .comparar td{ padding-left:6px; padding-right:6px; } }
 </style>
+<!-- Navidad: adornos (quitar este link para quitar la Navidad) -->
+<link rel="stylesheet" href="/start/assets/css/navidad.css?v=1">
 
 <!-- Meta Pixel Code: pixel "Rexsite.ai USA", el mismo de /start
      (la de español usa otro pixel). -->
@@ -331,6 +338,12 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
 
 <!-- ══════════════════ HEADER ══════════════════ -->
 <header class="hdr" id="hdr">
+  <!-- Navidad: franja de arriba -->
+  <a class="xmas-band" data-cta href="/start/signup.html">
+    <img src="/start/assets/img/acebo.svg" alt="" width="64" height="44">
+    <span><b>Holiday Special</b> <span class="xmas-band__sep">·</span> <span class="xmas-band__oferta"><span class="xmas-band__larga">Your website + RexSite Academy, both <strong>FREE</strong>.</span><span class="xmas-band__corta">Website + Academy, both <strong>FREE</strong></span></span> <span class="xmas-band__nota">No credit card.</span></span>
+    <svg class="arw" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
   <div class="wrap wrap--wide hdr__in">
     <a class="hdr__logo" href="#top" aria-label="RexSite">
       <img class="l-white" src="/start/assets/img/logo-white.png" alt="RexSite" width="664" height="200">
@@ -347,26 +360,39 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
 
 <!-- ══════════════════ HERO ══════════════════ -->
 <section class="hero">
+  <!-- Navidad: nieve y guirnalda (solo adorno) -->
+  <div class="xmas-nieve" aria-hidden="true"></div>
+  <div class="xmas-guirnalda" aria-hidden="true"></div>
   <div class="wrap wrap--wide">
     <div class="hero__grid">
 
       <div class="hero__txt">
-        <span class="badge rv"><span class="dot"></span>The New Way to Find and Close Real Estate Deals.</span>
+        <span class="badge rv"><svg class="xmas-estrella" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>Holiday Special</span>
 
-        <h1 class="rv rv-d1">Turn Your Ad Budget Into <span class="grad">More Real Estate Deals.</span></h1>
+        <h1 class="rv rv-d1">Ready to Sell More <span class="grad">Real Estate in 2027?</span></h1>
 
-        <h2 class="hero__h2 rv rv-d1">Get your real estate website free.</h2>
-
-        <p class="hero__lead rv rv-d2">Add AI to handle your leads 24/7. Activate a complete marketing system when you're ready to grow.</p>
-
-        <p class="hero__sub hero__lineas rv rv-d2">
-          <span><strong>Free website with built-in CRM + free Academy.</strong> No credit card required.</span>
-          <span><strong>An AI assistant</strong> that answers your leads 24/7.</span>
-          <span><strong>A complete system</strong> that brings you qualified buyers.</span>
-        </p>
+        <p class="hero__lead rv rv-d2">One complete system to get more clients. Start free and grow at your own pace.</p>
 
         <div class="offer rv rv-d3">
-          <p class="offer__top">With Rexsite Growth: results in 90 days. Or we work for free until you get them.</p>
+          <!-- Navidad: la escalera de 3 pasos -->
+          <ol class="xmas-pasos">
+            <li class="xmas-paso xmas-paso--gratis">
+              <img class="xmas-paso__acebo" src="/start/assets/img/acebo.svg" alt="" width="64" height="44">
+              <span class="xmas-paso__n">1</span>
+              <span class="xmas-paso__txt"><b>Start free</b><small>Your website + RexSite Academy. Ready in 5 minutes.</small></span>
+              <span class="xmas-paso__precio">FREE</span>
+            </li>
+            <li class="xmas-paso">
+              <span class="xmas-paso__n">2</span>
+              <span class="xmas-paso__txt"><b>Add AI</b><small>Answers buyers 24/7 and sends you every lead.</small></span>
+              <span class="xmas-paso__precio">$49/mo</span>
+            </li>
+            <li class="xmas-paso">
+              <span class="xmas-paso__n">3</span>
+              <span class="xmas-paso__txt"><b>Let us grow it</b><small>We run your Google and Meta ads. Results in 90 days, or we work for free.</small></span>
+              <span class="xmas-paso__precio">$599/mo</span>
+            </li>
+          </ol>
           <div class="offer__btns">
             <a class="btn btn--lg" data-cta href="/start/signup.html">
               Get My Free Website
@@ -377,6 +403,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
               <svg class="arw" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </a>
           </div>
+          <p class="xmas-nota">No credit card required.</p>
         </div>
       </div>
 
@@ -471,8 +498,11 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
 
     <div class="planes">
 
-      <article class="plan rv">
+      <article class="plan plan--xmas rv">
+        <!-- Navidad: acebo y sello -->
+        <img class="plan__acebo" src="/start/assets/img/acebo.svg" alt="" width="64" height="44">
         <p class="plan__lema">RexSite Website</p>
+        <span class="plan__sello">Holiday Special</span>
         <p class="plan__precio">Free<small> forever</small></p>
         <h3>Look Professional. Get Connected.</h3>
         <div class="txt">
@@ -627,7 +657,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
       <h2 class="rv">Meet <span class="grad">Rexsite Growth.</span></h2>
       <h3 class="h-sub rv rv-d1">Your Complete Real Estate Acquisition System.</h3>
       <div class="txt rv rv-d2">
-        <p class="lead">Rexsite Growth brings your website, buyer conversations, follow-up, CRM, and advertising together in one connected platform.</p>
+        <p class="lead">Rexsite Growth brings your website, buyer conversations, follow-up, lead management, and advertising together in one connected platform.</p>
         <p class="lead">We combine Google Ads, Meta Ads, AI-powered lead conversion, and advanced attribution with the tools you use to receive and manage every inquiry.</p>
         <p class="fuerte" style="margin-top:22px">We attract buyers. Answer their questions. Capture their interest. Keep follow-up moving. And use the results to improve your campaigns.</p>
         <p style="margin-top:22px">Here's how.</p>
@@ -646,9 +676,9 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
         <div class="txt rv rv-d1" style="margin-top:22px">
           <p class="lead">Upload your logo and cover image. Add your first properties.</p>
           <p>Your website gives buyers a clear, intuitive way to explore your listings, view photos, ask questions, and contact you.</p>
-          <p>Your contact tools and CRM are connected from the start.</p>
+          <p>Your contact tools and lead management are connected from the start.</p>
           <p class="fuerte" style="margin-top:20px">Your brand. Your properties. A professional first impression.</p>
-          <p class="muted" style="margin-top:14px">The five-minute setup gets your website and CRM ready. Campaign setup follows once your advertising accounts, budget, and campaign plan are agreed.</p>
+          <p class="muted" style="margin-top:14px">The five-minute setup gets your website and lead management ready. Campaign setup follows once your advertising accounts, budget, and campaign plan are agreed.</p>
         </div>
       </div>
 
@@ -676,7 +706,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
       <div class="txt rv rv-d1">
         <h3 class="h-sub">Buyers Can Reach You From Day One.</h3>
         <p class="lead">Every listing gives buyers an easy way to contact you — by text message, email, or your contact form.</p>
-        <p>Every inquiry is saved in your CRM, so you can follow up when you're ready.</p>
+        <p>Every inquiry is saved in your lead management system, so you can follow up when you're ready.</p>
         <p class="fuerte">Want every buyer answered instantly, 24/7? Add your AI assistant.</p>
       </div>
     </div>
@@ -768,7 +798,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
         <div class="txt">
           <p>Facebook and Instagram help you showcase your properties, reach potential buyers, and reconnect with interested visitors.</p>
           <p>We create and manage campaigns designed to turn that attention into inquiries.</p>
-          <p>Those inquiries enter the same platform, where your response tools and CRM keep the conversation moving.</p>
+          <p>Those inquiries enter the same platform, where your response tools and lead management keep the conversation moving.</p>
           <p class="fuerte">More than advertising. A coordinated buyer acquisition strategy.</p>
         </div>
       </article>
@@ -823,7 +853,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
       <div>
         <h2 class="rv">Your Leads, Clients, and Follow-Up. <span class="grad">In One Place.</span></h2>
         <div class="txt rv rv-d1" style="margin-top:22px">
-          <p class="lead">Your built-in CRM keeps your leads, clients, and contact history organized inside your Rexsite platform.</p>
+          <p class="lead">Your built-in lead management keeps your leads, clients, and contact history organized inside your Rexsite platform.</p>
           <p>See the property someone asked about, read their message or chat conversation, and keep track of who you've already answered.</p>
           <p>You focus on personal conversations, showings, and sales.</p>
           <p class="fuerte" style="margin-top:20px">Don't just pay for traffic. Turn it into opportunities.</p>
@@ -875,7 +905,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
       <h2 class="rv">Know What's Working. <span class="grad">Stop Paying for What Isn't.</span></h2>
       <p class="sub rv rv-d1">Advanced Tracking &amp; Attribution.</p>
       <div class="txt rv rv-d2">
-        <p class="lead">Your CRM keeps the commercial context behind your leads.</p>
+        <p class="lead">Your lead management system keeps the commercial context behind your leads.</p>
         <p>Tracking and attribution connect available campaign data with those inquiries and the progress recorded in your platform.</p>
         <p>We review which campaigns produce inquiries, which inquiries meet your qualification criteria, and which opportunities move forward.</p>
         <p>That helps us compare acquisition costs and decide where to adjust your advertising.</p>
@@ -894,7 +924,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
       <div class="txt rv rv-d1">
         <p class="lead">Google reaches buyers who are actively searching.</p>
         <p class="lead">Meta introduces your properties to more potential buyers.</p>
-        <p>Your website presents the properties. Chat answers inquiries and email notifies you. Your CRM keeps contacts and follow-up organized.</p>
+        <p>Your website presents the properties. Chat answers inquiries and email notifies you. Your lead management keeps contacts and follow-up organized.</p>
         <p>As you record which opportunities become qualified, book showings, or close, those results give us more information to improve your campaigns.</p>
         <p>We use that information to refine the ads, messages, and spending that bring the next buyers in.</p>
       </div>
@@ -931,7 +961,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
         <p class="sub" style="margin-top:6px">Get More From the Budget You're Already Spending.</p>
         <div class="txt">
           <p>We'll review your campaigns, tracking, and the process buyers go through after they click.</p>
-          <p>Then we'll connect your campaigns with your response tools and CRM, identify opportunities to reduce wasted spending, and use lead quality to guide improvements.</p>
+          <p>Then we'll connect your campaigns with your response tools and lead management, identify opportunities to reduce wasted spending, and use lead quality to guide improvements.</p>
           <p class="fuerte" style="margin-top:18px">Make your existing advertising work harder.</p>
         </div>
         <div class="camino__cta">
@@ -947,7 +977,7 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
         <p class="sub" style="margin-top:6px">Start With a Complete System, Not Trial and Error.</p>
         <div class="txt">
           <p>Start with your website, chat, and email in five minutes.</p>
-          <p>Add your branding and first properties. We'll help configure the CRM and follow-up, prepare your campaigns, and verify tracking before launch.</p>
+          <p>Add your branding and first properties. We'll help configure your lead management and follow-up, prepare your campaigns, and verify tracking before launch.</p>
           <p>You provide your property information, approve the plan and advertising budget, and handle the personal conversations that move opportunities toward a sale.</p>
           <p>Your platform supports the daily response and follow-up. We manage the campaigns and ongoing optimization.</p>
           <p class="fuerte" style="margin-top:18px">Start smarter. Grow with confidence.</p>
@@ -994,10 +1024,10 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
 
     <div class="vs__new precio rv rv-d2">
       <ul class="inc">
-        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Professional real estate website with built-in CRM</li>
+        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Professional real estate website with built-in lead management</li>
         <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>AI assistant configured for your properties and business</li>
         <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>New-lead notifications</li>
-        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Built-in CRM for leads, clients, and contact history</li>
+        <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Built-in lead management: leads, clients, and contact history</li>
         <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Google Ads campaign management</li>
         <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Facebook &amp; Instagram campaign management</li>
         <li><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Campaign strategy, testing, and optimization</li>
@@ -1021,6 +1051,8 @@ src="https://www.facebook.com/tr?id=1737083810729024&ev=PageView&noscript=1"
 
 <!-- ══════════════════ CIERRE ══════════════════ -->
 <section class="section s-dark close">
+  <!-- Navidad: guirnalda -->
+  <div class="xmas-guirnalda xmas-guirnalda--cierre" aria-hidden="true"></div>
   <div class="wrap">
     <div class="close__grid">
 
