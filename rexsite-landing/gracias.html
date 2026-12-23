@@ -156,7 +156,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=Lead&noscript=1"
     <!-- Activar la prueba en Stripe (registros de antes), como antes. -->
     <div class="solo-pago">
     <span class="eyebrow">Paso 2 de 2</span>
-    <h1>Último paso: activa tu prueba gratis.</h1>
+    <h1>Último paso: activa tu sitio.</h1>
 
     <!-- ?dir=nombre.rexsite.ai muestra la dirección que quedó apartada. Sin
          dirección (p. ej. cuando el sistema no respondió y los datos quedaron
@@ -167,15 +167,15 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=Lead&noscript=1"
     </p>
     <p id="msg-recibido">Recibimos tus datos.</p>
 
-    <!-- PAGO: link de pago de Stripe en pesos (14 días gratis, después $499
-         MXN al mes; Stripe cobra $0 hoy). Al terminar, Stripe manda a
-         /bienvenida.html. Con ?dir= el script le agrega
+    <!-- PAGO: link de Stripe de la promoción ($333 MXN al mes,
+         sin prueba gratis; el dashboard lo conoce en stripe_links_alta). Al terminar, Stripe manda a
+         /bienvenida.html?promo=333&session_id={CHECKOUT_SESSION_ID}. Con ?dir= el script le agrega
          ?client_reference_id=<dirección> (ver abajo). -->
     <div class="puente__pago">
-      <a class="btn btn--lg" id="ir-a-activar" href="https://buy.stripe.com/5kQ8wI7nw3Kl5yD2L16sw04" rel="noopener">
-        <span>ACTIVAR MIS 14 DÍAS GRATIS</span> <span class="arw" aria-hidden="true">→</span>
+      <a class="btn btn--lg" id="ir-a-activar" href="https://buy.stripe.com/6oUeV6dLU80Be591GX6sw0b" rel="noopener">
+        <span>PAGAR $333 MXN</span> <span class="arw" aria-hidden="true">→</span>
       </a>
-      <p class="puente__condiciones">Hoy no se te cobra nada. 14 días gratis y después $499 MXN al mes. Cancela cuando quieras.</p>
+      <p class="puente__condiciones">Hoy pagas tu primer mes. Después, $333 MXN cada mes. Cancela cuando quieras.</p>
     </div>
     </div>
 
@@ -239,7 +239,9 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=Lead&noscript=1"
   document.getElementById('ir-a-activar').addEventListener('click', function () {
     if (typeof window.fbq !== 'function') return;
     window.fbq('track', 'InitiateCheckout', {
-      content_name: 'Prueba 14 días',
+      content_name: 'Promoción 333 al mes',
+      value: 333,
+      currency: 'MXN',
       content_category: 'Suscripción RexSite'
     });
   });
