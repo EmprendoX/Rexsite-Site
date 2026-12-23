@@ -40,7 +40,12 @@ fbq('track', 'PageView');
     clave = 'rexsite_mx_prueba_' + sesion.slice(-24);
   } catch (e) { return; /* navegador muy viejo: no se cuenta */ }
   try { if (window.localStorage.getItem(clave)) return; } catch (e) { /* sin almacenamiento: se cuenta */ }
-  fbq('track', 'StartTrial', { value: 0, currency: 'MXN' }, { eventID: sesion });
+  // Con la promoción (?promo=333) ya hubo un cobro: es compra, no prueba.
+  if (new URLSearchParams(window.location.search).get('promo') === '333') {
+    fbq('track', 'Purchase', { value: 333, currency: 'MXN' }, { eventID: sesion });
+  } else {
+    fbq('track', 'StartTrial', { value: 0, currency: 'MXN' }, { eventID: sesion });
+  }
   try { window.localStorage.setItem(clave, '1'); } catch (e) { /* nada */ }
 })();
 </script>
@@ -99,7 +104,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
     </div>
 
-    <h1>¡Listo! Tu prueba gratis está activa.</h1>
+    <h1 id="titulo">¡Listo! Tu prueba gratis está activa.</h1>
 
     <p id="msg-dir" hidden>
       Tu sitio:<br>
@@ -129,6 +134,13 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
 <script>
 (function () {
   'use strict';
+  // Promoción de fin de año: Stripe regresa con ?promo=333.
+  try {
+    if (new URLSearchParams(window.location.search).get('promo') === '333') {
+      document.getElementById('titulo').textContent = '¡Listo! Recibimos tu pago.';
+      document.title = 'Recibimos tu pago — RexSite';
+    }
+  } catch (e) { /* navegador muy viejo: el texto de la prueba */ }
   // La dirección que guardó gracias.html (de las últimas 24 horas), como
   // texto y solo si tiene la forma nombre.rexsite.ai. Si no hay, no se muestra.
   try {
