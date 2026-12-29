@@ -68,6 +68,17 @@
 .close__price p + p{ margin-top:8px; }
 .mbar__p small s{ margin-right:4px; }
 @media (max-width:640px){ .hero .badge{ font-size:.68rem; letter-spacing:.08em; } .mbar .btn{ padding-inline:12px; } }
+/* ── RexSite Academy ── */
+@media (min-width:980px){ .hero .promo__n{ font-size:1.62rem; line-height:1.2; } }
+.acad{ display:grid; gap:clamp(28px,4vw,56px); grid-template-columns:1fr; align-items:center; margin-top:clamp(34px,4vw,52px); }
+.acad > *{ min-width:0; }
+@media (min-width:980px){ .acad{ grid-template-columns:1.3fr .9fr; } }
+.acad__art img{ width:100%; height:auto; display:block; }
+.acad__lista{ margin-top:16px; }
+.acad__mentor{ margin-top:clamp(32px,4vw,50px); padding:clamp(24px,3vw,36px); border-radius:var(--r-lg); background:#fff; border:1px solid var(--line); box-shadow:var(--sh-md); text-align:center; }
+.acad__mentor p{ max-width:68ch; margin:10px auto 0; }
+.acad__fin{ margin-top:clamp(28px,3vw,40px); text-align:center; }
+.acad__fin .btn{ margin-top:22px; }
 </style>
 
 <!-- Meta Pixel Code -->
@@ -120,7 +131,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
 
         <div class="offer rv rv-d3">
           <div class="promo">
-            <strong class="promo__n">Tu sitio y tu asistente de IA por <span class="nw">$333 MXN al mes.</span></strong>
+            <strong class="promo__n">Tu sitio, tu asistente de IA y acceso a RexSite Academy por <span class="nw">$333 MXN al mes.</span></strong>
             <p>Precio regular: <s class="antes">$499 MXN</s></p>
             <p>Menos de $12 pesos al día.</p>
           </div>
@@ -201,6 +212,47 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
           </a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ REXSITE ACADEMY ══════════════════
+     Capturas reales de academy.rexsite.app. Sin enlace a la Academy a
+     propósito: el acceso se da en bienvenida.html, después del pago. -->
+<section class="section s-ivory" id="academy">
+  <div class="wrap wrap--wide">
+    <div class="shead shead--center">
+      <span class="eyebrow rv">RexSite Academy · Incluido sin costo adicional</span>
+      <h2 class="rv rv-d1">También te enseñamos a <span class="grad">conseguir tus propios clientes.</span></h2>
+      <p class="lead rv rv-d2">Tener un sitio inmobiliario profesional es el primer paso. Ahora aprende cómo atraer compradores, captar nuevas propiedades y generar más oportunidades de venta.</p>
+    </div>
+    <div class="acad">
+      <div class="acad__art rv">
+        <img src="assets/img/promo-academy.webp" width="1600" height="1000" alt="RexSite Academy en una computadora: el temario del curso, una lección abierta y el mentor de inteligencia artificial contestando la pregunta de un asesor." loading="lazy">
+      </div>
+      <div>
+        <p class="rv">Con tu suscripción a RexSite recibes acceso a nuestro curso <strong>Sistema para Conseguir Clientes Inmobiliarios</strong>, desarrollado para ayudarte a construir tu propia estrategia de marketing inmobiliario.</p>
+        <p class="fuerte rv rv-d1" style="margin-top:22px">Aprende paso a paso a:</p>
+        <ul class="checks acad__lista rv rv-d1">
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Investigar tu mercado con inteligencia artificial.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Identificar a los compradores ideales para cada propiedad.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Entender qué los motiva a comprar o cambiar de casa.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Planear tus campañas en Google, Facebook e Instagram.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Armar tu presupuesto y tu plan de marketing de 90 días.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="acad__mentor rv rv-d1">
+      <h3>Aprende con tu propio mentor de inteligencia artificial.</h3>
+      <p>Pregunta, resuelve tus dudas y recibe orientación personalizada para aplicar cada lección a tu mercado, tus propiedades y tu negocio.</p>
+      <p>Avanza a tu propio ritmo, toma notas y pon en práctica lo aprendido.</p>
+    </div>
+    <div class="acad__fin rv rv-d2">
+      <p class="fuerte">Tu sitio. Tu asistente de IA. Tu formación en marketing inmobiliario.<br>Todo incluido en tu suscripción.</p>
+      <a class="btn btn--lg" data-cta href="/empezar.html">
+        QUIERO MI SITIO
+        <svg class="arw" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
     </div>
   </div>
 </section>
@@ -296,6 +348,9 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
           <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Galerías de fotografías y PDFs descargables.</li>
           <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Calculadora hipotecaria.</li>
           <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Formularios de contacto.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Acceso a RexSite Academy.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Curso Sistema para Conseguir Clientes Inmobiliarios.</li>
+          <li><span class="tick"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Mentor de inteligencia artificial para tu aprendizaje.</li>
         </ul>
       <div class="plan rv rv-d1">
         <p class="plan__mes">Todo incluido por</p>
@@ -356,7 +411,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
     <div class="faq">
       <details class="qa rv">
         <summary class="qa__q">¿Qué incluye la promoción?<span class="qa__ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="qa__a"><p>Tu sitio inmobiliario y tu asistente de inteligencia artificial, con todo incluido, por $333 MXN al mes en lugar de $499 MXN. Pagas mes con mes, sin adelantar meses.</p></div>
+        <div class="qa__a"><p>Tu sitio inmobiliario, tu asistente de inteligencia artificial y acceso a RexSite Academy, con todo incluido, por $333 MXN al mes en lugar de $499 MXN. Pagas mes con mes, sin adelantar meses.</p></div>
       </details>
       <details class="qa rv">
         <summary class="qa__q">¿El precio sube después?<span class="qa__ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -396,7 +451,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
     <div class="close__grid">
       <div>
         <h2 class="rv">Empieza 2027 con todo listo para <span class="grad">vender más.</span></h2>
-        <p class="lead rv rv-d1" style="margin-top:22px">Tu propio sitio inmobiliario profesional, tu asistente de inteligencia artificial y las herramientas para conseguir y atender a tus propios clientes.</p>
+        <p class="lead rv rv-d1" style="margin-top:22px">Tu propio sitio inmobiliario profesional, tu asistente de inteligencia artificial y RexSite Academy, para que aprendas a conseguir y atender a tus propios clientes.</p>
         <p class="fuerte rv rv-d2" style="margin-top:26px">Aprovecha nuestra promoción de fin de año.</p>
         <div class="close__price rv rv-d2">
           <p>Precio regular: <s class="antes">$499 MXN al mes</s></p>

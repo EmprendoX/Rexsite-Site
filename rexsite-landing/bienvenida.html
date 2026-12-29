@@ -80,6 +80,9 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
   font-weight:700; overflow-wrap:anywhere;
 }
 
+.academy{ margin-top:22px; padding:20px 18px; border-radius:var(--r-md); background:#fff; border:1px solid var(--line); }
+.academy p{ margin-bottom:16px; font-size:.97rem; }
+
 /* Aviso del correo: resaltado en dorado para que se lea. */
 .aviso{
   display:flex; gap:14px; align-items:flex-start; text-align:left;
@@ -128,6 +131,12 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
         <strong>correo no deseado o spam</strong>.
       </p>
     </div>
+
+    <!-- Solo con la promoción (?promo=333) -->
+    <div class="academy" id="academy" hidden>
+      <p><strong>Tu suscripción incluye RexSite Academy.</strong> Mientras tu sitio queda listo, crea tu cuenta de la Academy y empieza el curso. Es una cuenta aparte de la de tu panel.</p>
+      <a class="btn" href="https://academy.rexsite.app/cursos/sistema-clientes-inmobiliarios" target="_blank" rel="noopener">Entrar a RexSite Academy</a>
+    </div>
   </div>
 </main>
 
@@ -139,6 +148,7 @@ src="https://www.facebook.com/tr?id=956132630850037&ev=PageView&noscript=1"
     if (new URLSearchParams(window.location.search).get('promo') === '333') {
       document.getElementById('titulo').textContent = '¡Listo! Recibimos tu pago.';
       document.title = 'Recibimos tu pago — RexSite';
+      document.getElementById('academy').hidden = false;
     }
   } catch (e) { /* navegador muy viejo: el texto de la prueba */ }
   // La dirección que guardó gracias.html (de las últimas 24 horas), como
